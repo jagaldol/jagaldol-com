@@ -1,0 +1,379 @@
+<mxfile host="Electron" compressed="false">
+  <diagram id="harness" name="개인비서 하네스 구성">
+    <mxGraphModel dx="2175" dy="1308" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="1266" background="#FFFFFF" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="workspace" parent="1" style="rounded=0;fillColor=#FFFFFF;strokeColor=#78909F;strokeWidth=1.8;" value="" vertex="1">
+          <mxGeometry height="846" width="1352" x="24" y="396" as="geometry" />
+        </mxCell>
+        <mxCell id="guidance" parent="workspace" style="rounded=0;strokeWidth=1.2;fillColor=#EAF3F8;strokeColor=#8FA7B7;" value="" vertex="1">
+          <mxGeometry height="244" width="610" x="20" y="62" as="geometry" />
+        </mxCell>
+        <mxCell id="guidance-name" parent="guidance" style="text;html=0;whiteSpace=wrap;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fillColor=none;strokeColor=none;fontSize=17;fontStyle=1;fontColor=#263643;align=left;" value="행동 지침" vertex="1">
+          <mxGeometry height="26" width="570" x="16" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="agents-file" parent="guidance" style="rounded=0;fillColor=#FFFFFF;strokeWidth=1.2;shape=note;size=12;strokeColor=#8199AA;" value="" vertex="1">
+          <mxGeometry height="148" width="278" x="16" y="56" as="geometry" />
+        </mxCell>
+        <mxCell id="agents-title" parent="guidance" style="text;html=0;whiteSpace=wrap;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fillColor=none;strokeColor=none;fontSize=19;fontStyle=1;fontColor=#263643;align=left;" value="AGENTS.md" vertex="1">
+          <mxGeometry height="28" width="244" x="30" y="76" as="geometry" />
+        </mxCell>
+        <mxCell id="agents-body" parent="guidance" style="text;html=0;whiteSpace=wrap;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fillColor=none;strokeColor=none;fontSize=13;fontStyle=0;fontColor=#263643;align=left;" value="공통 행동 규칙 · 사용자 선호&#xa;작업별 문서·스킬 진입점" vertex="1">
+          <mxGeometry height="64" width="244" x="30" y="114" as="geometry" />
+        </mxCell>
+        <mxCell id="docs" parent="guidance" style="rounded=0;fillColor=#FFFFFF;strokeColor=#72808C;strokeWidth=1.2;shape=folder;tabPosition=left;tabWidth=54;tabHeight=10;" value="" vertex="1">
+          <mxGeometry height="148" width="276" x="318" y="56" as="geometry" />
+        </mxCell>
+        <mxCell id="docs-title" parent="guidance" style="text;html=0;whiteSpace=wrap;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fillColor=none;strokeColor=none;fontSize=16;fontStyle=1;fontColor=#263643;align=left;" value="_agent_docs/" vertex="1">
+          <mxGeometry height="26" width="242" x="334" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="docs-body" parent="guidance" style="text;html=0;whiteSpace=wrap;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fillColor=none;strokeColor=none;fontSize=13;fontStyle=0;fontColor=#263643;align=left;" value="도메인별 플레이북&#xa;상세 운영 기준" vertex="1">
+          <mxGeometry height="64" width="242" x="334" y="118" as="geometry" />
+        </mxCell>
+        <mxCell id="context" parent="workspace" style="rounded=0;strokeWidth=1.2;fillColor=#F3EFF8;strokeColor=#AB9ABD;" value="" vertex="1">
+          <mxGeometry height="244" width="262" x="654" y="62" as="geometry" />
+        </mxCell>
+        <mxCell id="context-name" parent="context" style="text;html=0;whiteSpace=wrap;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fillColor=none;strokeColor=none;fontSize=17;fontStyle=1;fontColor=#263643;align=left;" value="맥락 · 기록 형식" vertex="1">
+          <mxGeometry height="26" width="230" x="16" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="profile" parent="context" style="rounded=0;fillColor=#FFFFFF;strokeColor=#72808C;strokeWidth=1.2;shape=folder;tabPosition=left;tabWidth=54;tabHeight=10;" value="" vertex="1">
+          <mxGeometry height="78" width="230" x="16" y="48" as="geometry" />
+        </mxCell>
+        <mxCell id="profile-name" parent="context" style="text;html=0;whiteSpace=wrap;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fillColor=none;strokeColor=none;fontSize=16;fontStyle=1;fontColor=#263643;align=left;" value="_Profile/" vertex="1">
+          <mxGeometry height="24" width="202" x="30" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="profile-body" parent="context" style="text;html=0;whiteSpace=wrap;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fillColor=none;strokeColor=none;fontSize=13;fontStyle=0;fontColor=#263643;align=left;" value="선호 · 생활 맥락&#xa;장기 기록" vertex="1">
+          <mxGeometry height="32" width="202" x="30" y="86" as="geometry" />
+        </mxCell>
+        <mxCell id="templates" parent="context" style="rounded=0;fillColor=#FFFFFF;strokeColor=#72808C;strokeWidth=1.2;shape=folder;tabPosition=left;tabWidth=54;tabHeight=10;" value="" vertex="1">
+          <mxGeometry height="78" width="230" x="16" y="144" as="geometry" />
+        </mxCell>
+        <mxCell id="templates-name" parent="context" style="text;html=0;whiteSpace=wrap;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fillColor=none;strokeColor=none;fontSize=16;fontStyle=1;fontColor=#263643;align=left;" value="_Templates/" vertex="1">
+          <mxGeometry height="24" width="202" x="30" y="156" as="geometry" />
+        </mxCell>
+        <mxCell id="templates-body" parent="context" style="text;html=0;whiteSpace=wrap;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fillColor=none;strokeColor=none;fontSize=13;fontStyle=0;fontColor=#263643;align=left;" value="노트 유형별 형식&#xa;속성 · 본문 구조" vertex="1">
+          <mxGeometry height="32" width="202" x="30" y="182" as="geometry" />
+        </mxCell>
+        <mxCell id="records" parent="workspace" style="rounded=0;strokeWidth=1.2;fillColor=#EDF5E8;strokeColor=#8DA284;" value="" vertex="1">
+          <mxGeometry height="244" width="392" x="940" y="62" as="geometry" />
+        </mxCell>
+        <mxCell id="records-name" parent="records" style="text;html=0;whiteSpace=wrap;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fillColor=none;strokeColor=none;fontSize=17;fontStyle=1;fontColor=#263643;align=left;" value="개인 기록" vertex="1">
+          <mxGeometry height="26" width="360" x="16" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="folder-0" parent="records" style="rounded=0;shape=folder;tabPosition=left;tabWidth=7;tabHeight=4;fillColor=none;strokeColor=#6D8365;strokeWidth=1;" value="" vertex="1">
+          <mxGeometry height="16" width="20" x="16" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="folder-name-0" parent="records" style="text;html=0;whiteSpace=wrap;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fillColor=none;strokeColor=none;fontSize=15;fontStyle=1;fontColor=#263643;align=left;" value="Journal/" vertex="1">
+          <mxGeometry height="24" width="148" x="46" y="48" as="geometry" />
+        </mxCell>
+        <mxCell id="folder-desc-0" parent="records" style="text;html=0;whiteSpace=wrap;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fillColor=none;strokeColor=none;fontSize=13;fontStyle=0;fontColor=#52664A;align=left;" value="일간·월간 기록" vertex="1">
+          <mxGeometry height="20" width="148" x="46" y="71" as="geometry" />
+        </mxCell>
+        <mxCell id="folder-1" parent="records" style="rounded=0;shape=folder;tabPosition=left;tabWidth=7;tabHeight=4;fillColor=none;strokeColor=#6D8365;strokeWidth=1;" value="" vertex="1">
+          <mxGeometry height="16" width="20" x="204" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="folder-name-1" parent="records" style="text;html=0;whiteSpace=wrap;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fillColor=none;strokeColor=none;fontSize=15;fontStyle=1;fontColor=#263643;align=left;" value="Tasks/" vertex="1">
+          <mxGeometry height="24" width="148" x="234" y="48" as="geometry" />
+        </mxCell>
+        <mxCell id="folder-desc-1" parent="records" style="text;html=0;whiteSpace=wrap;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fillColor=none;strokeColor=none;fontSize=13;fontStyle=0;fontColor=#52664A;align=left;" value="할 일·진행 상태" vertex="1">
+          <mxGeometry height="20" width="148" x="234" y="71" as="geometry" />
+        </mxCell>
+        <mxCell id="folder-2" parent="records" style="rounded=0;shape=folder;tabPosition=left;tabWidth=7;tabHeight=4;fillColor=none;strokeColor=#6D8365;strokeWidth=1;" value="" vertex="1">
+          <mxGeometry height="16" width="20" x="16" y="105" as="geometry" />
+        </mxCell>
+        <mxCell id="folder-name-2" parent="records" style="text;html=0;whiteSpace=wrap;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fillColor=none;strokeColor=none;fontSize=15;fontStyle=1;fontColor=#263643;align=left;" value="Knowledge/" vertex="1">
+          <mxGeometry height="24" width="148" x="46" y="103" as="geometry" />
+        </mxCell>
+        <mxCell id="folder-desc-2" parent="records" style="text;html=0;whiteSpace=wrap;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fillColor=none;strokeColor=none;fontSize=13;fontStyle=0;fontColor=#52664A;align=left;" value="자료·학습·지식" vertex="1">
+          <mxGeometry height="20" width="148" x="46" y="126" as="geometry" />
+        </mxCell>
+        <mxCell id="folder-3" parent="records" style="rounded=0;shape=folder;tabPosition=left;tabWidth=7;tabHeight=4;fillColor=none;strokeColor=#6D8365;strokeWidth=1;" value="" vertex="1">
+          <mxGeometry height="16" width="20" x="204" y="105" as="geometry" />
+        </mxCell>
+        <mxCell id="folder-name-3" parent="records" style="text;html=0;whiteSpace=wrap;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fillColor=none;strokeColor=none;fontSize=15;fontStyle=1;fontColor=#263643;align=left;" value="Life/" vertex="1">
+          <mxGeometry height="24" width="148" x="234" y="103" as="geometry" />
+        </mxCell>
+        <mxCell id="folder-desc-3" parent="records" style="text;html=0;whiteSpace=wrap;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fillColor=none;strokeColor=none;fontSize=13;fontStyle=0;fontColor=#52664A;align=left;" value="생활·경험" vertex="1">
+          <mxGeometry height="20" width="148" x="234" y="126" as="geometry" />
+        </mxCell>
+        <mxCell id="folder-4" parent="records" style="rounded=0;shape=folder;tabPosition=left;tabWidth=7;tabHeight=4;fillColor=none;strokeColor=#6D8365;strokeWidth=1;" value="" vertex="1">
+          <mxGeometry height="16" width="20" x="16" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="folder-name-4" parent="records" style="text;html=0;whiteSpace=wrap;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fillColor=none;strokeColor=none;fontSize=15;fontStyle=1;fontColor=#263643;align=left;" value="Career/" vertex="1">
+          <mxGeometry height="24" width="148" x="46" y="158" as="geometry" />
+        </mxCell>
+        <mxCell id="folder-desc-4" parent="records" style="text;html=0;whiteSpace=wrap;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fillColor=none;strokeColor=none;fontSize=13;fontStyle=0;fontColor=#52664A;align=left;" value="경력·프로젝트" vertex="1">
+          <mxGeometry height="20" width="148" x="46" y="181" as="geometry" />
+        </mxCell>
+        <mxCell id="folder-5" parent="records" style="rounded=0;shape=folder;tabPosition=left;tabWidth=7;tabHeight=4;fillColor=none;strokeColor=#6D8365;strokeWidth=1;" value="" vertex="1">
+          <mxGeometry height="16" width="20" x="204" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="folder-name-5" parent="records" style="text;html=0;whiteSpace=wrap;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fillColor=none;strokeColor=none;fontSize=15;fontStyle=1;fontColor=#263643;align=left;" value="Ideas/" vertex="1">
+          <mxGeometry height="24" width="148" x="234" y="158" as="geometry" />
+        </mxCell>
+        <mxCell id="folder-desc-5" parent="records" style="text;html=0;whiteSpace=wrap;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fillColor=none;strokeColor=none;fontSize=13;fontStyle=0;fontColor=#52664A;align=left;" value="아이디어" vertex="1">
+          <mxGeometry height="20" width="148" x="234" y="181" as="geometry" />
+        </mxCell>
+        <mxCell id="record-links" parent="records" style="text;html=0;whiteSpace=wrap;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fillColor=none;strokeColor=none;fontSize=13;fontStyle=0;fontColor=#52664A;align=left;" value="Markdown · 속성 · 위키링크 · 허브" vertex="1">
+          <mxGeometry height="20" width="360" x="16" y="216" as="geometry" />
+        </mxCell>
+        <mxCell id="skills" parent="workspace" style="rounded=0;fillColor=#EAF3F8;strokeColor=#8FA7B7;strokeWidth=1.2;" value="" vertex="1">
+          <mxGeometry height="490" width="1312" x="20" y="334" as="geometry" />
+        </mxCell>
+        <mxCell id="skills-title" parent="skills" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fontSize=18;fontStyle=1;fontColor=#263643;fillColor=none;strokeColor=none;" value=".agents/skills/ — 핵심 2개 + 작업별 15개" vertex="1">
+          <mxGeometry height="30" width="850" x="18" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="core-box-lifebase" parent="skills" style="rounded=0;fillColor=#FFFFFF;strokeColor=#68869B;strokeWidth=1.5;" value="" vertex="1">
+          <mxGeometry height="92" width="628" x="18" y="54" as="geometry" />
+        </mxCell>
+        <mxCell id="core-name-lifebase" parent="skills" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fontSize=20;fontStyle=1;fontColor=#263643;fillColor=none;strokeColor=none;" value="lifebase" vertex="1">
+          <mxGeometry height="30" width="388" x="34" y="66" as="geometry" />
+        </mxCell>
+        <mxCell id="core-when-lifebase" parent="skills" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fontSize=14;fontStyle=1;fontColor=#526F87;fillColor=none;strokeColor=none;" value="상시 적용" vertex="1">
+          <mxGeometry height="26" width="182" x="446" y="68" as="geometry" />
+        </mxCell>
+        <mxCell id="core-desc-lifebase" parent="skills" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fontSize=14;fontStyle=0;fontColor=#263643;fillColor=none;strokeColor=none;" value="공통 작업 지침 · 관련 기록과 절차 참조" vertex="1">
+          <mxGeometry height="24" width="590" x="34" y="108" as="geometry" />
+        </mxCell>
+        <mxCell id="core-box-note-writing" parent="skills" style="rounded=0;fillColor=#FFFFFF;strokeColor=#68869B;strokeWidth=1.5;" value="" vertex="1">
+          <mxGeometry height="92" width="628" x="666" y="54" as="geometry" />
+        </mxCell>
+        <mxCell id="core-name-note-writing" parent="skills" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fontSize=20;fontStyle=1;fontColor=#263643;fillColor=none;strokeColor=none;" value="lifebase-note-writing" vertex="1">
+          <mxGeometry height="30" width="388" x="682" y="66" as="geometry" />
+        </mxCell>
+        <mxCell id="core-when-note-writing" parent="skills" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fontSize=14;fontStyle=1;fontColor=#526F87;fillColor=none;strokeColor=none;" value="노트 작성 시 적용" vertex="1">
+          <mxGeometry height="26" width="182" x="1094" y="68" as="geometry" />
+        </mxCell>
+        <mxCell id="core-desc-note-writing" parent="skills" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fontSize=14;fontStyle=0;fontColor=#263643;fillColor=none;strokeColor=none;" value="제목 · 본문 · 위키링크 · 기록 품질 기준" vertex="1">
+          <mxGeometry height="24" width="590" x="682" y="108" as="geometry" />
+        </mxCell>
+        <mxCell id="specialist-skills" parent="skills" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fontSize=15;fontStyle=1;fontColor=#263643;fillColor=none;strokeColor=none;" value="작업별 스킬 · 요청과 작업에 따라 선택" vertex="1">
+          <mxGeometry height="26" width="700" x="18" y="166" as="geometry" />
+        </mxCell>
+        <mxCell id="skill-category-0" parent="skills" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fontSize=16;fontStyle=1;fontColor=#263643;fillColor=none;strokeColor=none;" value="일정 · Task · 5" vertex="1">
+          <mxGeometry height="26" width="400" x="18" y="204" as="geometry" />
+        </mxCell>
+        <mxCell id="all-skill-role-journal-day-planning" parent="skills" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fontSize=14;fontStyle=1;fontColor=#263643;fillColor=none;strokeColor=none;" value="일정 계획" vertex="1">
+          <mxGeometry height="20" width="402" x="18" y="244" as="geometry" />
+        </mxCell>
+        <mxCell id="all-skill-id-journal-day-planning" parent="skills" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fontSize=13;fontStyle=0;fontColor=#526473;fillColor=none;strokeColor=none;" value="journal-day-planning" vertex="1">
+          <mxGeometry height="20" width="402" x="18" y="265" as="geometry" />
+        </mxCell>
+        <mxCell id="all-skill-role-journal-wrapup" parent="skills" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fontSize=14;fontStyle=1;fontColor=#263643;fillColor=none;strokeColor=none;" value="일간 마감" vertex="1">
+          <mxGeometry height="20" width="402" x="18" y="288" as="geometry" />
+        </mxCell>
+        <mxCell id="all-skill-id-journal-wrapup" parent="skills" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fontSize=13;fontStyle=0;fontColor=#526473;fillColor=none;strokeColor=none;" value="journal-wrapup" vertex="1">
+          <mxGeometry height="20" width="402" x="18" y="309" as="geometry" />
+        </mxCell>
+        <mxCell id="all-skill-role-journal-daily-tarot" parent="skills" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fontSize=14;fontStyle=1;fontColor=#263643;fillColor=none;strokeColor=none;" value="오늘의 타로" vertex="1">
+          <mxGeometry height="20" width="402" x="18" y="332" as="geometry" />
+        </mxCell>
+        <mxCell id="all-skill-id-journal-daily-tarot" parent="skills" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fontSize=13;fontStyle=0;fontColor=#526473;fillColor=none;strokeColor=none;" value="journal-daily-tarot" vertex="1">
+          <mxGeometry height="20" width="402" x="18" y="353" as="geometry" />
+        </mxCell>
+        <mxCell id="all-skill-role-task-board-maintenance" parent="skills" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fontSize=14;fontStyle=1;fontColor=#263643;fillColor=none;strokeColor=none;" value="Task 보드 관리" vertex="1">
+          <mxGeometry height="20" width="402" x="18" y="376" as="geometry" />
+        </mxCell>
+        <mxCell id="all-skill-id-task-board-maintenance" parent="skills" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fontSize=13;fontStyle=0;fontColor=#526473;fillColor=none;strokeColor=none;" value="task-board-maintenance" vertex="1">
+          <mxGeometry height="20" width="402" x="18" y="397" as="geometry" />
+        </mxCell>
+        <mxCell id="all-skill-role-task-archive-completed" parent="skills" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fontSize=14;fontStyle=1;fontColor=#263643;fillColor=none;strokeColor=none;" value="완료 Task 보관" vertex="1">
+          <mxGeometry height="20" width="402" x="18" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="all-skill-id-task-archive-completed" parent="skills" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fontSize=13;fontStyle=0;fontColor=#526473;fillColor=none;strokeColor=none;" value="task-archive-completed" vertex="1">
+          <mxGeometry height="20" width="402" x="18" y="441" as="geometry" />
+        </mxCell>
+        <mxCell id="skill-category-1" parent="skills" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fontSize=16;fontStyle=1;fontColor=#263643;fillColor=none;strokeColor=none;" value="워크스페이스 정비 · 5" vertex="1">
+          <mxGeometry height="26" width="400" x="450" y="204" as="geometry" />
+        </mxCell>
+        <mxCell id="skill-divider-1" parent="skills" style="fillColor=#C1D1DC;strokeColor=none;" value="" vertex="1">
+          <mxGeometry height="264" width="1" x="435" y="206" as="geometry" />
+        </mxCell>
+        <mxCell id="all-skill-role-lifebase-onboarding" parent="skills" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fontSize=14;fontStyle=1;fontColor=#263643;fillColor=none;strokeColor=none;" value="첫 설정·온보딩" vertex="1">
+          <mxGeometry height="20" width="402" x="450" y="244" as="geometry" />
+        </mxCell>
+        <mxCell id="all-skill-id-lifebase-onboarding" parent="skills" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fontSize=13;fontStyle=0;fontColor=#526473;fillColor=none;strokeColor=none;" value="lifebase-onboarding" vertex="1">
+          <mxGeometry height="20" width="402" x="450" y="265" as="geometry" />
+        </mxCell>
+        <mxCell id="all-skill-role-lifebase-instruction-maintenance" parent="skills" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fontSize=14;fontStyle=1;fontColor=#263643;fillColor=none;strokeColor=none;" value="지침·스킬 유지관리" vertex="1">
+          <mxGeometry height="20" width="402" x="450" y="288" as="geometry" />
+        </mxCell>
+        <mxCell id="all-skill-id-lifebase-instruction-maintenance" parent="skills" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fontSize=13;fontStyle=0;fontColor=#526473;fillColor=none;strokeColor=none;" value="lifebase-instruction-maintenance" vertex="1">
+          <mxGeometry height="20" width="402" x="450" y="309" as="geometry" />
+        </mxCell>
+        <mxCell id="all-skill-role-attachments-optimize-media" parent="skills" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fontSize=14;fontStyle=1;fontColor=#263643;fillColor=none;strokeColor=none;" value="첨부 최적화" vertex="1">
+          <mxGeometry height="20" width="402" x="450" y="332" as="geometry" />
+        </mxCell>
+        <mxCell id="all-skill-id-attachments-optimize-media" parent="skills" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fontSize=13;fontStyle=0;fontColor=#526473;fillColor=none;strokeColor=none;" value="attachments-optimize-media" vertex="1">
+          <mxGeometry height="20" width="402" x="450" y="353" as="geometry" />
+        </mxCell>
+        <mxCell id="all-skill-role-lifebase-structure-review" parent="skills" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fontSize=14;fontStyle=1;fontColor=#263643;fillColor=none;strokeColor=none;" value="폴더·허브 구조 점검" vertex="1">
+          <mxGeometry height="20" width="402" x="450" y="376" as="geometry" />
+        </mxCell>
+        <mxCell id="all-skill-id-lifebase-structure-review" parent="skills" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fontSize=13;fontStyle=0;fontColor=#526473;fillColor=none;strokeColor=none;" value="lifebase-structure-review" vertex="1">
+          <mxGeometry height="20" width="402" x="450" y="397" as="geometry" />
+        </mxCell>
+        <mxCell id="all-skill-role-lifebase-content-import" parent="skills" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fontSize=14;fontStyle=1;fontColor=#263643;fillColor=none;strokeColor=none;" value="기록 가져오기" vertex="1">
+          <mxGeometry height="20" width="402" x="450" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="all-skill-id-lifebase-content-import" parent="skills" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fontSize=13;fontStyle=0;fontColor=#526473;fillColor=none;strokeColor=none;" value="lifebase-content-import" vertex="1">
+          <mxGeometry height="20" width="402" x="450" y="441" as="geometry" />
+        </mxCell>
+        <mxCell id="skill-category-2" parent="skills" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fontSize=16;fontStyle=1;fontColor=#263643;fillColor=none;strokeColor=none;" value="CLI · 자동화 · 동기화 · 백업 · 5" vertex="1">
+          <mxGeometry height="26" width="400" x="882" y="204" as="geometry" />
+        </mxCell>
+        <mxCell id="skill-divider-2" parent="skills" style="fillColor=#C1D1DC;strokeColor=none;" value="" vertex="1">
+          <mxGeometry height="264" width="1" x="867" y="206" as="geometry" />
+        </mxCell>
+        <mxCell id="all-skill-role-lifebase-cli" parent="skills" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fontSize=14;fontStyle=1;fontColor=#263643;fillColor=none;strokeColor=none;" value="설치·인증·Agent 연결" vertex="1">
+          <mxGeometry height="20" width="402" x="882" y="244" as="geometry" />
+        </mxCell>
+        <mxCell id="all-skill-id-lifebase-cli" parent="skills" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fontSize=13;fontStyle=0;fontColor=#526473;fillColor=none;strokeColor=none;" value="lifebase-cli" vertex="1">
+          <mxGeometry height="20" width="402" x="882" y="265" as="geometry" />
+        </mxCell>
+        <mxCell id="all-skill-role-lifebase-update" parent="skills" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fontSize=14;fontStyle=1;fontColor=#263643;fillColor=none;strokeColor=none;" value="제품 업데이트" vertex="1">
+          <mxGeometry height="20" width="402" x="882" y="288" as="geometry" />
+        </mxCell>
+        <mxCell id="all-skill-id-lifebase-update" parent="skills" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fontSize=13;fontStyle=0;fontColor=#526473;fillColor=none;strokeColor=none;" value="lifebase-update" vertex="1">
+          <mxGeometry height="20" width="402" x="882" y="309" as="geometry" />
+        </mxCell>
+        <mxCell id="all-skill-role-lifebase-syncthing" parent="skills" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fontSize=14;fontStyle=1;fontColor=#263643;fillColor=none;strokeColor=none;" value="기기 간 동기화" vertex="1">
+          <mxGeometry height="20" width="402" x="882" y="332" as="geometry" />
+        </mxCell>
+        <mxCell id="all-skill-id-lifebase-syncthing" parent="skills" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fontSize=13;fontStyle=0;fontColor=#526473;fillColor=none;strokeColor=none;" value="lifebase-syncthing" vertex="1">
+          <mxGeometry height="20" width="402" x="882" y="353" as="geometry" />
+        </mxCell>
+        <mxCell id="all-skill-role-lifebase-restic-backup" parent="skills" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fontSize=14;fontStyle=1;fontColor=#263643;fillColor=none;strokeColor=none;" value="백업·복원" vertex="1">
+          <mxGeometry height="20" width="402" x="882" y="376" as="geometry" />
+        </mxCell>
+<mxCell id="all-skill-role-lifebase-automation" parent="skills" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fontSize=14;fontStyle=1;fontColor=#263643;fillColor=none;strokeColor=none;" value="아침 정리 자동화" vertex="1">
+          <mxGeometry height="20" width="402" x="882" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="all-skill-id-lifebase-restic-backup" parent="skills" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fontSize=13;fontStyle=0;fontColor=#526473;fillColor=none;strokeColor=none;" value="lifebase-restic-backup" vertex="1">
+          <mxGeometry height="20" width="402" x="882" y="397" as="geometry" />
+        </mxCell>
+<mxCell id="all-skill-id-lifebase-automation" parent="skills" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fontSize=13;fontStyle=0;fontColor=#526473;fillColor=none;strokeColor=none;" value="lifebase-automation" vertex="1">
+          <mxGeometry height="20" width="402" x="882" y="441" as="geometry" />
+        </mxCell>
+        <mxCell id="workspace-name" parent="workspace" style="text;html=0;whiteSpace=wrap;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fillColor=none;strokeColor=none;fontSize=20;fontStyle=1;fontColor=#263643;align=left;" value="Lifebase Workspace" vertex="1">
+          <mxGeometry height="28" width="258" x="20" y="12" as="geometry" />
+        </mxCell>
+        <mxCell id="human-request" edge="1" parent="1" source="user" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#536775;strokeWidth=1.5;endArrow=block;endFill=1;exitX=0;exitY=0.35;entryX=0.5;entryY=0;startArrow=block;startFill=1;" target="agent">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="314" y="49.2" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="human-obsidian" edge="1" parent="1" source="user" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#536775;strokeWidth=1.5;endArrow=block;endFill=1;exitX=1;exitY=0.35;entryX=0.5;entryY=0;startArrow=block;startFill=1;" target="obsidian">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1132" y="49.2" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="obsidian-records" edge="1" parent="1" source="obsidian" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#536775;strokeWidth=1.5;endArrow=block;endFill=1;exitX=0.8;exitY=1;entryX=0.6581632653061225;entryY=0;startArrow=block;startFill=1;" target="records">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="agent-guidance" edge="1" parent="1" source="agent" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#536775;strokeWidth=1.5;endArrow=block;endFill=1;exitX=0.5;exitY=1;entryX=0.4426229508196721;entryY=0;" target="guidance">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="agent-context" edge="1" parent="1" source="agent" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#536775;strokeWidth=1.5;endArrow=block;endFill=1;exitX=0.65;exitY=1;entryX=0.5;entryY=0;" target="context">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="359" y="367" />
+              <mxPoint x="809" y="367" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="agent-records" edge="1" parent="1" source="agent" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#536775;strokeWidth=1.5;endArrow=block;endFill=1;exitX=0.9;exitY=1;entryX=0.25;entryY=0;startArrow=block;startFill=1;" target="records">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="434" y="332" />
+              <mxPoint x="1062" y="332" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="agents-skill-reference" edge="1" parent="1" source="agents-file" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#607F98;strokeWidth=1.2;endArrow=open;endFill=0;exitX=0.5;exitY=1;entryX=0.11814024390243902;entryY=0;" target="skills">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="user" parent="1" style="rounded=0;fillColor=none;strokeColor=none;strokeWidth=1.2;" value="" vertex="1">
+          <mxGeometry height="72" width="44" x="678" y="24" as="geometry" />
+        </mxCell>
+        <mxCell id="user-icon" parent="1" style="shape=image;imageAspect=1;image=data:image/svg+xml,PHN2ZyBzdHJva2Utd2lkdGg9IjEuNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiM0NDQiPjxjaXJjbGUgY3g9IjEyIiBjeT0iOCIgcj0iNSIgLz48cGF0aCBkPSJNMjAgMjFhOCA4IDAgMCAwLTE2IDAiIC8+PC9zdmc+;" value="" vertex="1">
+          <mxGeometry height="44" width="44" x="678" y="24" as="geometry" />
+        </mxCell>
+        <mxCell id="user-name" parent="1" style="text;html=0;whiteSpace=wrap;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fillColor=none;strokeColor=none;fontSize=16;fontStyle=1;fontColor=#263643;align=center;" value="사용자" vertex="1">
+          <mxGeometry height="24" width="100" x="650" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="obsidian" parent="1" style="rounded=0;fillColor=#FFFFFF;strokeColor=#8A77AC;strokeWidth=1.6;" value="" vertex="1">
+          <mxGeometry height="134" width="300" x="982" y="166" as="geometry" />
+        </mxCell>
+        <mxCell id="obs-logo" parent="1" style="shape=image;imageAspect=1;image=data:image/svg+xml,PHN2ZyBmaWxsPSJub25lIiBoZWlnaHQ9IjEwMCUiIHdpZHRoPSIxMDAlIiB2aWV3Qm94PSIwIDAgNTEyIDUxMiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KCTxyYWRpYWxHcmFkaWVudCBpZD0ibG9nby1ib3R0b20tbGVmdCIgY3g9IjAiIGN5PSIwIiBncmFkaWVudFRyYW5zZm9ybT0ibWF0cml4KC01OSAtMjI1IDE1MCAtMzkgMTYxLjQgNDcwKSIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiIHI9IjEiPgoJCTxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iI2ZmZiIgc3RvcC1vcGFjaXR5PSIuNCIvPgoJCTxzdG9wIG9mZnNldD0iMSIgc3RvcC1vcGFjaXR5PSIuMSIvPgoJPC9yYWRpYWxHcmFkaWVudD4KCTxyYWRpYWxHcmFkaWVudCBpZD0ibG9nby10b3AtcmlnaHQiIGN4PSIwIiBjeT0iMCIgZ3JhZGllbnRUcmFuc2Zvcm09Im1hdHJpeCg1MCAtMzc5IDI4MCAzNyAzNjAgMzc0LjIpIiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSIgcj0iMSI+CgkJPHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjZmZmIiBzdG9wLW9wYWNpdHk9Ii42Ii8+CgkJPHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjZmZmIiBzdG9wLW9wYWNpdHk9Ii4xIi8+Cgk8L3JhZGlhbEdyYWRpZW50PgoJPHJhZGlhbEdyYWRpZW50IGlkPSJsb2dvLXRvcC1sZWZ0IiBjeD0iMCIgY3k9IjAiIGdyYWRpZW50VHJhbnNmb3JtPSJtYXRyaXgoNjkgLTMxOSAyMTggNDcgMTc1LjQgMzA3KSIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiIHI9IjEiPgoJCTxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iI2ZmZiIgc3RvcC1vcGFjaXR5PSIuOCIvPgoJCTxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI2ZmZiIgc3RvcC1vcGFjaXR5PSIuNCIvPgoJPC9yYWRpYWxHcmFkaWVudD4KCTxyYWRpYWxHcmFkaWVudCBpZD0ibG9nby1ib3R0b20tcmlnaHQiIGN4PSIwIiBjeT0iMCIgZ3JhZGllbnRUcmFuc2Zvcm09Im1hdHJpeCgtOTYgLTE2MyAxODcgLTExMSAzMzUuMyA1MTIuMikiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIiByPSIxIj4KCQk8c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiNmZmYiIHN0b3Atb3BhY2l0eT0iLjMiLz4KCQk8c3RvcCBvZmZzZXQ9IjEiIHN0b3Atb3BhY2l0eT0iLjMiLz4KCTwvcmFkaWFsR3JhZGllbnQ+Cgk8cmFkaWFsR3JhZGllbnQgaWQ9ImxvZ28tdG9wLWVkZ2UiIGN4PSIwIiBjeT0iMCIgZ3JhZGllbnRUcmFuc2Zvcm09Im1hdHJpeCgtMzYgMTY2IC0xMTIgLTI0IDMxMCAxMjguMikiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIiByPSIxIj4KCQk8c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiNmZmYiIHN0b3Atb3BhY2l0eT0iMCIvPgoJCTxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI2ZmZiIgc3RvcC1vcGFjaXR5PSIuMiIvPgoJPC9yYWRpYWxHcmFkaWVudD4KCTxyYWRpYWxHcmFkaWVudCBpZD0ibG9nby1sZWZ0LWVkZ2UiIGN4PSIwIiBjeT0iMCIgZ3JhZGllbnRUcmFuc2Zvcm09Im1hdHJpeCg4OCA4OSAtMTkwIDE4NyAxMTEgMjIwLjIpIiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSIgcj0iMSI+CgkJPHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjZmZmIiBzdG9wLW9wYWNpdHk9Ii4yIi8+CgkJPHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjZmZmIiBzdG9wLW9wYWNpdHk9Ii40Ii8+Cgk8L3JhZGlhbEdyYWRpZW50PgoJPHJhZGlhbEdyYWRpZW50IGlkPSJsb2dvLWJvdHRvbS1lZGdlIiBjeD0iMCIgY3k9IjAiIGdyYWRpZW50VHJhbnNmb3JtPSJtYXRyaXgoOSAxMzAgLTI3NiAyMCAyMTUgMjg0KSIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiIHI9IjEiPgoJCTxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iI2ZmZiIgc3RvcC1vcGFjaXR5PSIuMiIvPgoJCTxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI2ZmZiIgc3RvcC1vcGFjaXR5PSIuMyIvPgoJPC9yYWRpYWxHcmFkaWVudD4KCTxyYWRpYWxHcmFkaWVudCBpZD0ibG9nby1taWRkbGUtZWRnZSIgY3g9IjAiIGN5PSIwIiBncmFkaWVudFRyYW5zZm9ybT0ibWF0cml4KC0xOTggLTEwNCAzMjcgLTYyMyA0MDAgMzk5LjIpIiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSIgcj0iMSI+CgkJPHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjZmZmIiBzdG9wLW9wYWNpdHk9Ii4yIi8+CgkJPHN0b3Agb2Zmc2V0PSIuNSIgc3RvcC1jb2xvcj0iI2ZmZiIgc3RvcC1vcGFjaXR5PSIuMiIvPgoJCTxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI2ZmZiIgc3RvcC1vcGFjaXR5PSIuMyIvPgoJPC9yYWRpYWxHcmFkaWVudD4KCTxjbGlwUGF0aCBpZD0iY2xpcCI+CgkJPHBhdGggZD0iTS4yLjJoNTEydjUxMkguMnoiLz4KCTwvY2xpcFBhdGg+Cgk8ZyBjbGlwLXBhdGg9InVybCgjY2xpcCkiPgoJCTxwYXRoIGQ9Ik0zODIuMyA0NzUuNmMtMy4xIDIzLjQtMjYgNDEuNi00OC43IDM1LjMtMzIuNC04LjktNjkuOS0yMi44LTEwMy42LTI1LjRsLTUxLjctNGEzNCAzNCAwIDAgMS0yMi0xMC4ybC04OS05MS43YTM0IDM0IDAgMCAxLTYuNy0zNy43czU1LTEyMSA1Ny4xLTEyNy4zYzItNi4zIDkuNi02MS4yIDE0LTkwLjYgMS4yLTcuOSA1LTE1IDExLTIwLjNMMjQ4IDguOWEzNC4xIDM0LjEgMCAwIDEgNDkuNiA0LjNMMzg2IDEyNS42YTM3IDM3IDAgMCAxIDcuNiAyMi40YzAgMjEuMyAxLjggNjUgMTMuNiA5My4yIDExLjUgMjcuMyAzMi41IDU3IDQzLjUgNzEuNWExNy4zIDE3LjMgMCAwIDEgMS4zIDE5LjIgMTQ5NCAxNDk0IDAgMCAxLTQ0LjggNzAuNmMtMTUgMjIuMy0yMS45IDQ5LjktMjUgNzMuMXoiIGZpbGw9IiM2YzMxZTMiLz4KCQk8cGF0aCBkPSJNMTY1LjkgNDc4LjNjNDEuNC04NCA0MC4yLTE0NC4yIDIyLjYtMTg3LTE2LjItMzkuNi00Ni4zLTY0LjUtNzAtODAtLjYgMi4zLTEuMyA0LjQtMi4yIDYuNUw2MC42IDM0MmEzNCAzNCAwIDAgMCA2LjYgMzcuN2w4OS4xIDkxLjdhMzQgMzQgMCAwIDAgOS42IDd6IiBmaWxsPSJ1cmwoI2xvZ28tYm90dG9tLWxlZnQpIi8+CgkJPHBhdGggZD0iTTI3OC40IDMwNy44YzExLjIgMS4yIDIyLjIgMy42IDMyLjggNy42IDM0IDEyLjcgNjUgNDEuMiA5MC41IDk2LjMgMS44LTMuMSAzLjYtNi4yIDUuNi05LjJhMTUzNiAxNTM2IDAgMCAwIDQ0LjgtNzAuNiAxNyAxNyAwIDAgMC0xLjMtMTkuMmMtMTEtMTQuNi0zMi00NC4yLTQzLjUtNzEuNS0xMS44LTI4LjItMTMuNS03Mi0xMy42LTkzLjIgMC04LjEtMi42LTE2LTcuNi0yMi40TDI5Ny42IDEzLjJhMzQgMzQgMCAwIDAtMS41LTEuNyA5NiA5NiAwIDAgMSAyIDU0IDE5OC4zIDE5OC4zIDAgMCAxLTE3LjYgNDEuM2wtNy4yIDE0LjJhMTcxIDE3MSAwIDAgMC0xOS40IDcxYy0xLjIgMjkuNCA0LjggNjYuNCAyNC41IDExNS44eiIgZmlsbD0idXJsKCNsb2dvLXRvcC1yaWdodCkiLz4KCQk8cGF0aCBkPSJNMjc4LjQgMzA3LjhjLTE5LjctNDkuNC0yNS44LTg2LjQtMjQuNS0xMTUuOWExNzEgMTcxIDAgMCAxIDE5LjQtNzFjMi4zLTQuOCA0LjgtOS41IDcuMi0xNC4xIDcuMS0xMy45IDE0LTI3IDE3LjYtNDEuNGE5NiA5NiAwIDAgMC0yLTU0QTM0LjEgMzQuMSAwIDAgMCAyNDggOWwtMTA1LjQgOTQuOGEzNC4xIDM0LjEgMCAwIDAtMTAuOSAyMC4zbC0xMi44IDg1LS41IDIuM2MyMy44IDE1LjUgNTQgNDAuNCA3MC4xIDgwYTE0NyAxNDcgMCAwIDEgNy44IDI0LjhjMjgtNi44IDU1LjctMTEgODIuMS04LjN6IiBmaWxsPSJ1cmwoI2xvZ28tdG9wLWxlZnQpIi8+CgkJPHBhdGggZD0iTTMzMy42IDUxMWMyMi43IDYuMiA0NS42LTEyIDQ4LjctMzUuNGExODcgMTg3IDAgMCAxIDE5LjQtNjMuOWMtMjUuNi01NS01Ni41LTgzLjYtOTAuNC05Ni4zLTM2LTEzLjQtNzUuMi05LTExNSAuNyA4LjkgNDAuNCAzLjYgOTMuMy0zMC40IDE2Mi4yIDQgMS44IDguMSAzIDEyLjUgMy4zIDAgMCAyNC40IDIgNTMuNiA0LjEgMjkgMiA3Mi40IDE3LjEgMTAxLjYgMjUuMnoiIGZpbGw9InVybCgjbG9nby1ib3R0b20tcmlnaHQpIi8+CgkJPGcgY2xpcC1ydWxlPSJldmVub2RkIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiPgoJCQk8cGF0aCBkPSJNMjU0LjEgMTkwYy0xLjMgMjkuMiAyLjQgNjIuOCAyMi4xIDExMi4xbC02LjItLjVjLTE3LjctNTEuNS0yMS41LTc4LTIwLjItMTA3LjZhMTc0LjcgMTc0LjcgMCAwIDEgMjAuNC03MmMyLjQtNC45IDgtMTQuMSAxMC41LTE4LjggNy4xLTEzLjcgMTEuOS0yMSAxNi0zMy42IDUuNy0xNy41IDQuNS0yNS45IDMuOC0zNC4xIDQuNiAyOS45LTEyLjcgNTYtMjUuNyA4Mi40YTE3Ny4xIDE3Ny4xIDAgMCAwLTIwLjcgNzJ6IiBmaWxsPSJ1cmwoI2xvZ28tdG9wLWVkZ2UpIi8+CgkJCTxwYXRoIGQ9Ik0xOTQuMyAyOTMuNGMyLjQgNS40IDQuNiA5LjggNiAxNi41TDE5NSAzMTFjLTIuMS03LjgtMy44LTEzLjQtNi44LTIwLTE3LjgtNDItNDYuMy02My42LTY5LjctNzkuNSAyOC4yIDE1LjIgNTcuMiAzOSA3NS43IDgxLjl6IiBmaWxsPSJ1cmwoI2xvZ28tbGVmdC1lZGdlKSIvPgoJCQk8cGF0aCBkPSJNMjAwLjYgMzE1LjFjOS44IDQ2LTEuMiAxMDQuMi0zMy42IDE2MC45IDI3LjEtNTYuMiA0MC4yLTExMC4xIDI5LjMtMTYweiIgZmlsbD0idXJsKCNsb2dvLWJvdHRvbS1lZGdlKSIvPgoJCQk8cGF0aCBkPSJNMzEyLjUgMzExYzUzLjEgMTkuOSA3My42IDYzLjYgODguOSAxMDAtMTktMzguMS00NS4yLTgwLjMtOTAuOC05Ni0zNC44LTExLjgtNjQuMS0xMC40LTExNC4zIDFsLTEuMS01YzUzLjItMTIuMSA4MS0xMy41IDExNy4zIDB6IiBmaWxsPSJ1cmwoI2xvZ28tbWlkZGxlLWVkZ2UpIi8+CgkJPC9nPgoJPC9nPgo8L3N2Zz4K;" value="" vertex="1">
+          <mxGeometry height="28" width="28" x="1000" y="181" as="geometry" />
+        </mxCell>
+        <mxCell id="obs-name" parent="1" style="text;html=0;whiteSpace=wrap;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fillColor=none;strokeColor=none;fontSize=19;fontStyle=1;fontColor=#263643;align=left;" value="Obsidian" vertex="1">
+          <mxGeometry height="30" width="222" x="1040" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="obs-body" parent="1" style="text;html=0;whiteSpace=wrap;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fillColor=none;strokeColor=none;fontSize=14;fontStyle=0;fontColor=#526473;align=left;" value="노트 작성·탐색&#xa;Bases · Tasks · Day Planner" vertex="1">
+          <mxGeometry height="48" width="260" x="1000" y="226" as="geometry" />
+        </mxCell>
+        <mxCell id="agent" parent="1" style="rounded=0;fillColor=#FFFFFF;strokeColor=#607F98;strokeWidth=1.6;" value="" vertex="1">
+          <mxGeometry height="134" width="300" x="164" y="166" as="geometry" />
+        </mxCell>
+        <mxCell id="agent-name" parent="1" style="text;html=0;whiteSpace=wrap;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fillColor=none;strokeColor=none;fontSize=19;fontStyle=1;fontColor=#263643;align=left;" value="AI 에이전트" vertex="1">
+          <mxGeometry height="28" width="264" x="182" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="agent-icon-openai" parent="1" style="shape=image;imageAspect=1;image=data:image/svg+xml,PHN2ZyBmaWxsPSIjMDAwMDAwIiByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48dGl0bGU+T3BlbkFJPC90aXRsZT48cGF0aCBkPSJNMjIuMjgxOSA5LjgyMTFhNS45ODQ3IDUuOTg0NyAwIDAgMC0uNTE1Ny00LjkxMDggNi4wNDYyIDYuMDQ2MiAwIDAgMC02LjUwOTgtMi45QTYuMDY1MSA2LjA2NTEgMCAwIDAgNC45ODA3IDQuMTgxOGE1Ljk4NDcgNS45ODQ3IDAgMCAwLTMuOTk3NyAyLjkgNi4wNDYyIDYuMDQ2MiAwIDAgMCAuNzQyNyA3LjA5NjYgNS45OCA1Ljk4IDAgMCAwIC41MTEgNC45MTA3IDYuMDUxIDYuMDUxIDAgMCAwIDYuNTE0NiAyLjkwMDFBNS45ODQ3IDUuOTg0NyAwIDAgMCAxMy4yNTk5IDI0YTYuMDU1NyA2LjA1NTcgMCAwIDAgNS43NzE4LTQuMjA1OCA1Ljk4OTQgNS45ODk0IDAgMCAwIDMuOTk3Ny0yLjkwMDEgNi4wNTU3IDYuMDU1NyAwIDAgMC0uNzQ3NS03LjA3Mjl6bS05LjAyMiAxMi42MDgxYTQuNDc1NSA0LjQ3NTUgMCAwIDEtMi44NzY0LTEuMDQwOGwuMTQxOS0uMDgwNCA0Ljc3ODMtMi43NTgyYS43OTQ4Ljc5NDggMCAwIDAgLjM5MjctLjY4MTN2LTYuNzM2OWwyLjAyIDEuMTY4NmEuMDcxLjA3MSAwIDAgMSAuMDM4LjA1MnY1LjU4MjZhNC41MDQgNC41MDQgMCAwIDEtNC40OTQ1IDQuNDk0NHptLTkuNjYwNy00LjEyNTRhNC40NzA4IDQuNDcwOCAwIDAgMS0uNTM0Ni0zLjAxMzdsLjE0Mi4wODUyIDQuNzgzIDIuNzU4MmEuNzcxMi43NzEyIDAgMCAwIC43ODA2IDBsNS44NDI4LTMuMzY4NXYyLjMzMjRhLjA4MDQuMDgwNCAwIDAgMS0uMDMzMi4wNjE1TDkuNzQgMTkuOTUwMmE0LjQ5OTIgNC40OTkyIDAgMCAxLTYuMTQwOC0xLjY0NjR6TTIuMzQwOCA3Ljg5NTZhNC40ODUgNC40ODUgMCAwIDEgMi4zNjU1LTEuOTcyOFYxMS42YS43NjY0Ljc2NjQgMCAwIDAgLjM4NzkuNjc2NWw1LjgxNDQgMy4zNTQzLTIuMDIwMSAxLjE2ODVhLjA3NTcuMDc1NyAwIDAgMS0uMDcxIDBsLTQuODMwMy0yLjc4NjVBNC41MDQgNC41MDQgMCAwIDEgMi4zNDA4IDcuODcyem0xNi41OTYzIDMuODU1OEwxMy4xMDM4IDguMzY0IDE1LjExOTIgNy4yYS4wNzU3LjA3NTcgMCAwIDEgLjA3MSAwbDQuODMwMyAyLjc5MTNhNC40OTQ0IDQuNDk0NCAwIDAgMS0uNjc2NSA4LjEwNDJ2LTUuNjc3MmEuNzkuNzkgMCAwIDAtLjQwNy0uNjY3em0yLjAxMDctMy4wMjMxbC0uMTQyLS4wODUyLTQuNzczNS0yLjc4MThhLjc3NTkuNzc1OSAwIDAgMC0uNzg1NCAwTDkuNDA5IDkuMjI5N1Y2Ljg5NzRhLjA2NjIuMDY2MiAwIDAgMSAuMDI4NC0uMDYxNWw0LjgzMDMtMi43ODY2YTQuNDk5MiA0LjQ5OTIgMCAwIDEgNi42ODAyIDQuNjZ6TTguMzA2NSAxMi44NjNsLTIuMDItMS4xNjM4YS4wODA0LjA4MDQgMCAwIDEtLjAzOC0uMDU2N1Y2LjA3NDJhNC40OTkyIDQuNDk5MiAwIDAgMSA3LjM3NTctMy40NTM3bC0uMTQyLjA4MDVMOC43MDQgNS40NTlhLjc5NDguNzk0OCAwIDAgMC0uMzkyNy42ODEzem0xLjA5NzYtMi4zNjU0bDIuNjAyLTEuNDk5OCAyLjYwNjkgMS40OTk4djIuOTk5NGwtMi41OTc0IDEuNDk5Ny0yLjYwNjctMS40OTk3WiIvPjwvc3ZnPg==;" value="" vertex="1">
+          <mxGeometry height="24" width="24" x="203" y="222" as="geometry" />
+        </mxCell>
+        <mxCell id="agent-icon-claude" parent="1" style="shape=image;imageAspect=1;image=data:image/svg+xml,PHN2ZyBmaWxsPSIjRDk3NzU3IiByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48dGl0bGU+Q2xhdWRlPC90aXRsZT48cGF0aCBkPSJtNC43MTQ0IDE1Ljk1NTUgNC43MTc0LTIuNjQ3MS4wNzktLjIzMDctLjA3OS0uMTI3NWgtLjIzMDdsLS43ODkzLS4wNDg2LTIuNjk1Ni0uMDcyOS0yLjMzNzUtLjA5NzEtMi4yNjQ2LS4xMjE0LS41NzA3LS4xMjE1LS41MzQzLS43MDQyLjA1NDYtLjM1MjIuNDc5Ny0uMzIxOC42ODYuMDYwOCAxLjUxNzkuMTAzMiAyLjI3NjcuMTU3OCAxLjY1MTQuMDk3MiAyLjQ0NjguMjU1aC4zODg2bC4wNTQ2LS4xNTc5LS4xMzM2LS4wOTcxLS4xMDMyLS4wOTcyTDYuOTczIDkuODM1NmwtMi41NS0xLjY4NzktMS4zMzU2LS45NzE0LS43MjI1LS40OTE4LS4zNjQzLS40NjE0LS4xNTc4LTEuMDA3OC42NTU3LS43MjI1Ljg4MDMuMDYwNy4yMjQ2LjA2MDcuODkyNS42ODYgMS45MDY0IDEuNDc1NCAyLjQ4OTMgMS44MzM2LjM2NDMuMzAzNS4xNDU3LS4xMDMyLjAxODItLjA3MjgtLjE2NC0uMjczMy0xLjM1MzktMi40NDY3LTEuNDQ1LTIuNDg5My0uNjQzNS0xLjAzMi0uMTctLjYxOTRjLS4wNjA3LS4yNTUtLjEwMzItLjQ2NzQtLjEwMzItLjcyODVMNi4yODcuMTMzNSA2LjY5OTcgMGwuOTk1Ny4xMzM2LjQxOS4zNjQyLjYxOTIgMS40MTQ3IDEuMDAxOCAyLjIyODIgMS41NTQzIDMuMDI5Ni40NTUzLjg5ODUuMjQyOS44MzE4LjA5MS4yNTVoLjE1Nzl2LS4xNDU3bC4xMjc1LTEuNzA2LjIzNjgtMi4wOTQ3LjIzMDctMi42OTU3LjA3ODktLjc1ODkuMzc2NC0uOTEwNy43NDY4LS40OTE4LjU4MjguMjc5My40Nzk3LjY4Ni0uMDY2OC40NDMzLS4yODUzIDEuODUxNy0uNTU4NiAyLjkwMjEtLjM2NDMgMS45NDI5aC4yMTI1bC4yNDI5LS4yNDI5Ljk4MzUtMS4zMDUzIDEuNjUxNC0yLjA2NDMuNzI4Ni0uODE5Ni44NS0uOTA0Ni41NDY0LS40MzExaDEuMDMyMWwuNzU5IDEuMTI5My0uMzQgMS4xNjU3LTEuMDYyNSAxLjM0NzgtLjg4MDQgMS4xNDE0LTEuMjYyOCAxLjctLjc4OTMgMS4zNi4wNzI5LjEwOTMuMTg4Mi0uMDE4MyAyLjg1MzUtLjYwNyAxLjU0MjEtLjI3OTQgMS44Mzk2LS4zMTU3LjgzMTguMzg4Ni4wOTEuMzk0Ni0uMzI3OC44MDc1LTEuOTY3LjQ4NTctMi4zMDcyLjQ2MTQtMy40MzY0LjgxMzYtLjA0MjUuMDMwNC4wNDg2LjA2MDcgMS41NDgyLjE0NTcuNjYxOC4wMzY0aDEuNjIxbDMuMDE3NS4yMjQ3Ljc4OTIuNTIyLjQ3MzYuNjM3Ni0uMDc5LjQ4NTctMS4yMTQyLjYxOTMtMS42MzkzLS4zODg2LTMuODI1LS45MTA3LTEuMzExMy0uMzI3OWgtLjE4MjJ2LjEwOTNsMS4wOTI5IDEuMDY4NiAyLjAwMzUgMS44MDkyIDIuNTA3NSAyLjMzMTQuMTI3NS41NzY4LS4zMjE4LjQ1NTQtLjM0LS4wNDg2LTIuMjAzOS0xLjY1NzUtLjg1LS43NDY4LTEuOTI0Ni0xLjYyMWgtLjEyNzV2LjE3bC40NDMyLjY0OTYgMi4zNDM2IDMuNTIxNC4xMjE0IDEuMDgwNy0uMTcuMzUyMS0uNjA3MS4yMTI1LS42Njc5LS4xMjE0LTEuMzcyMS0xLjkyNDZMMTQuMzggMTcuOTU5bC0xLjE0MTQtMS45NDI4LS4xMzk3LjA3OS0uNjc0IDcuMjU1Mi0uMzE1Ni4zNzAzLS43Mjg2LjI3OTMtLjYwNzEtLjQ2MTQtLjMyMTgtLjc0NjguMzIxOC0xLjQ3NTMuMzg4Ni0xLjkyNDYuMzE1Ny0xLjUzLjI4NTMtMS45MDA0LjE3LS42MzE0LS4wMTIxLS4wNDI1LS4xMzk3LjAxODItMS40MzI4IDEuOTY3Mi0yLjE3OTYgMi45NDQ2LTEuNzI0MyAxLjg0NTYtLjQxMjguMTY0LS43MTY0LS4zNzA0LjA2NjctLjY2MTguNDAwOC0uNTg4OSAyLjM4Ni0zLjAzNTcgMS40Mzg5LTEuODgyLjkyOS0xLjA4NjgtLjAwNjItLjE1NzloLS4wNTQ2bC02LjMzODUgNC4xMTY0LTEuMTI5My4xNDU3LS40ODU3LS40NTU0LjA2MDgtLjc0NjcuMjMwNy0uMjQyOSAxLjkwNjQtMS4zMTE0WiIvPjwvc3ZnPg==;" value="" vertex="1">
+          <mxGeometry height="24" width="24" x="269" y="222" as="geometry" />
+        </mxCell>
+        <mxCell id="agent-icon-gemini" parent="1" style="shape=image;imageAspect=1;image=data:image/svg+xml,PHN2ZyBmaWxsPSIjOEU3NUIyIiByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48dGl0bGU+R29vZ2xlIEdlbWluaTwvdGl0bGU+PHBhdGggZD0iTTExLjA0IDE5LjMyUTEyIDIxLjUxIDEyIDI0cTAtMi40OS45My00LjY4Ljk2LTIuMTkgMi41OC0zLjgxdDMuODEtMi41NVEyMS41MSAxMiAyNCAxMnEtMi40OSAwLTQuNjgtLjkzYTEyLjMgMTIuMyAwIDAgMS0zLjgxLTIuNTggMTIuMyAxMi4zIDAgMCAxLTIuNTgtMy44MVExMiAyLjQ5IDEyIDBxMCAyLjQ5LS45NiA0LjY4LS45MyAyLjE5LTIuNTUgMy44MWExMi4zIDEyLjMgMCAwIDEtMy44MSAyLjU4UTIuNDkgMTIgMCAxMnEyLjQ5IDAgNC42OC45NiAyLjE5LjkzIDMuODEgMi41NXQyLjU1IDMuODEiLz48L3N2Zz4=;" value="" vertex="1">
+          <mxGeometry height="24" width="24" x="335" y="222" as="geometry" />
+        </mxCell>
+        <mxCell id="agent-icon-cursor" parent="1" style="shape=image;imageAspect=1;image=data:image/svg+xml,PHN2ZyBmaWxsPSIjMDAwMDAwIiByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48dGl0bGU+Q3Vyc29yPC90aXRsZT48cGF0aCBkPSJNMTEuNTAzLjEzMSAxLjg5MSA1LjY3OGEuODQuODQgMCAwIDAtLjQyLjcyNnYxMS4xODhjMCAuMy4xNjIuNTc1LjQyLjcyNGw5LjYwOSA1LjU1YTEgMSAwIDAgMCAuOTk4IDBsOS42MS01LjU1YS44NC44NCAwIDAgMCAuNDItLjcyNFY2LjQwNGEuODQuODQgMCAwIDAtLjQyLS43MjZMMTIuNDk3LjEzMWExLjAxIDEuMDEgMCAwIDAtLjk5NiAwTTIuNjU3IDYuMzM4aDE4LjU1Yy4yNjMgMCAuNDMuMjg3LjI5Ny41MTVMMTIuMjMgMjIuOTE4Yy0uMDYyLjEwNy0uMjI5LjA2NC0uMjI5LS4wNlYxMi4zMzVhLjU5LjU5IDAgMCAwLS4yOTUtLjUxbC05LjExLTUuMjU3Yy0uMTA5LS4wNjMtLjA2NC0uMjMuMDYxLS4yMyIvPjwvc3ZnPg==;" value="" vertex="1">
+          <mxGeometry height="24" width="24" x="401" y="222" as="geometry" />
+        </mxCell>
+        <mxCell id="request-label" parent="1" style="text;html=0;whiteSpace=wrap;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fillColor=none;strokeColor=none;fontSize=14;fontStyle=0;fontColor=#263643;align=center;" value="요청 · 대화" vertex="1">
+          <mxGeometry height="24" width="200" x="396" y="25" as="geometry" />
+        </mxCell>
+        <mxCell id="human-write" parent="1" style="text;html=0;whiteSpace=wrap;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fillColor=none;strokeColor=none;fontSize=14;fontStyle=0;fontColor=#263643;align=center;" value="직접 작성 · 탐색" vertex="1">
+          <mxGeometry height="24" width="200" x="820" y="25" as="geometry" />
+        </mxCell>
+        <mxCell id="obsidian-readwrite" parent="1" style="text;html=0;whiteSpace=wrap;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fillColor=none;strokeColor=none;fontSize=13;fontStyle=0;fontColor=#263643;align=left;" value="읽기·쓰기" vertex="1">
+          <mxGeometry height="24" width="124" x="1230" y="352" as="geometry" />
+        </mxCell>
+        <mxCell id="guidance-read" parent="1" style="text;html=0;whiteSpace=wrap;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fillColor=none;strokeColor=none;fontSize=13;fontStyle=0;fontColor=#263643;align=left;" value="지침 참조" vertex="1">
+          <mxGeometry height="24" width="124" x="174" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="context-read" parent="1" style="text;html=0;whiteSpace=wrap;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fillColor=none;strokeColor=none;fontSize=13;fontStyle=0;fontColor=#263643;align=left;" value="맥락·형식 참조" vertex="1">
+          <mxGeometry height="24" width="146" x="626" y="344" as="geometry" />
+        </mxCell>
+        <mxCell id="record-readwrite" parent="1" style="text;html=0;whiteSpace=wrap;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fillColor=none;strokeColor=none;fontSize=13;fontStyle=0;fontColor=#263643;align=left;" value="기록 조회·갱신" vertex="1">
+          <mxGeometry height="24" width="160" x="846" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="tool-name-0" parent="1" style="text;html=0;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fontSize=12;fontColor=#526473;fillColor=none;strokeColor=none;" value="Codex" vertex="1">
+          <mxGeometry height="20" width="72" x="179" y="253" as="geometry" />
+        </mxCell>
+        <mxCell id="tool-name-1" parent="1" style="text;html=0;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fontSize=12;fontColor=#526473;fillColor=none;strokeColor=none;" value="Claude Code" vertex="1">
+          <mxGeometry height="20" width="72" x="245" y="253" as="geometry" />
+        </mxCell>
+        <mxCell id="tool-name-2" parent="1" style="text;html=0;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fontSize=12;fontColor=#526473;fillColor=none;strokeColor=none;" value="Gemini" vertex="1">
+          <mxGeometry height="20" width="72" x="311" y="253" as="geometry" />
+        </mxCell>
+        <mxCell id="tool-name-3" parent="1" style="text;html=0;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fontSize=12;fontColor=#526473;fillColor=none;strokeColor=none;" value="Cursor" vertex="1">
+          <mxGeometry height="20" width="72" x="377" y="253" as="geometry" />
+        </mxCell>
+        <mxCell id="skill-entry-label" parent="1" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Helvetica;fontSize=12;fontStyle=0;fontColor=#526473;fillColor=none;strokeColor=none;" value="작업별 스킬 진입점" vertex="1">
+          <mxGeometry height="22" width="176" x="216" y="704" as="geometry" />
+        </mxCell>
+        <mxCell id="diagram-name-label" parent="1" style="text;html=1;whiteSpace=wrap;fillColor=none;strokeColor=none;fontFamily=Helvetica;fontSize=14;align=left;verticalAlign=top;spacing=0;" value="&lt;div style=&quot;font-size:22px;font-weight:700;line-height:28px;color:#243746;&quot;&gt;Lifebase&lt;/div&gt;&lt;div style=&quot;font-size:14px;font-weight:400;line-height:24px;color:#526473;&quot;&gt;개인비서 하네스 구성도&lt;/div&gt;" vertex="1">
+          <mxGeometry height="56" width="270" x="24" y="24" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

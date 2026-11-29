@@ -17,11 +17,11 @@ export const metadata = {
   image_list_path: "/projects/ai/undoc/images/",
 }
 
-Undoc은 `Gemma-2-2b-it` 베이스 모델에 **RAG**와 **RAFT** 기법을 적용해 개발된 **의료 상담 챗봇**입니다. **RAG** 기반의 하이브리드 검색 기법을 통해 의료 질의 응답 데이터를 효과적으로 검색하며, **RAFT**는 불완전한 검색 결과에 대한 강건성을 높이는 역할을 합니다. 이 모델은 초거대 `AI 헬스 케어 질의응답 데이터`을 활용하여 학습되었으며, **96.02%의 평균 응답 유사도**([**semantic similarity**](https://docs.ragas.io/en/latest/concepts/metrics/available_metrics/semantic_similarity))를 기록하며 기존 모델 대비 **16% 성능 향상**을 달성했습니다.
+Undoc은 `Gemma-2-2b-it` 베이스 모델에 **RAG**와 **RAFT** 기법을 적용해 개발된 **의료 상담 챗봇**입니다. **RAG** 기반의 하이브리드 검색 기법을 통해 의료 질의 응답 데이터를 효과적으로 검색하며, **RAFT**는 불완전한 검색 결과에 대한 강건성을 높이는 역할을 합니다. 이 모델은 초거대 `AI 헬스 케어 질의응답 데이터`을 활용하여 학습되었으며, RAGAS Semantic Similarity 평가에서 **평균 답변 유사도 79.98% → 96.02%, 16.04%p 상승**을 기록했습니다.
 
 **RAG**의 하이브리드 검색 기법은 관련 문서 검색에서 높은 일관성을 보여, 다양한 질의에 대한 응답을 더욱 정확하게 제공합니다. 다만, 본 연구에 사용된 데이터셋이 특정 질문 유형에 초점이 맞춰져 있어, 더 다양한 의료 질의에 대한 성능을 보장하기 위해서는 추가적인 데이터 확장이 필요합니다.
 
-추가적으로, 저는 `LangChain`을 사용해 **RAFT** 및 **RAG** 시스템을 설계하고, `FastAPI` 기반의 **LLM 추론 서버 개발**을 구축했습니다. 또한, 검색된 문서와 질의에 기반한 응답 생성을 위해 `pinecone`을 이용한 임베딩 및 하이브리드 검색을 구현했습니다.
+저는 `LangChain` 기반 **RAFT·RAG 시스템과 하이브리드 검색 리트리버**, `FastAPI` 추론 서버와 `Next.js` 서비스를 개발했습니다. 팀원이 수집·전처리하고 Pinecone에 임베딩한 의료 데이터를 검색과 응답 생성 파이프라인에 연결했습니다.
 
 이 과정에서 LangChain의 **HuggingFacePipeline 클래스의 `stream()` 메서드가 `Gemma-2-2b-it` 모델에서 작동하지 않는 오류를 발견하여, `self.pipeline.model.generate` 대신 `self.pipeline`을 직접 호출하는 방식으로 구조를 개선하여 해결**했습니다. 해당 수정은 [PR](https://github.com/langchain-ai/langchain/pull/26531)로 반영되었으며, 이를 통해 **LangChain 프로젝트에 기여**했습니다.
 

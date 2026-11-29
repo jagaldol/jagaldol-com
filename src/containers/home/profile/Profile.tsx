@@ -46,6 +46,7 @@ export default function Profile() {
         </ProfileContent>
 
         <ProfileContent title="자격·시험">
+          <Paragraph content="TOEIC · 795점" description="2026.11.15. 응시 · 2028.11.15.까지 유효" />
           <Paragraph content="TOEIC Speaking · IM2, 120점" description="2025.03.15. 응시 · 2027.03.15.까지 유효" />
           <Paragraph content="SQL개발자(SQLD)" description="2024.12.13. 취득 · 영구 자격" />
           <Paragraph content="TOPCIT · 수준 4, 730점" description="2024.10.12. 응시" />

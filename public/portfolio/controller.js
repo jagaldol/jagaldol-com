@@ -9,7 +9,7 @@ class SlidePresentation {
     this.editing = false
     this.canEdit = location.protocol === "file:" || ["localhost", "127.0.0.1", "[::1]"].includes(location.hostname)
     document.querySelector("#editToggle").hidden = !this.canEdit
-    this.storageKey = "hyejun-portfolio-html-2026-09-17-v17"
+    this.storageKey = "hyejun-portfolio-html-2026-11-29-v18"
     this.items = [...document.querySelectorAll("[data-edit]")]
     this.items.forEach((el, i) => (el.dataset.editId = i))
     this.restore()

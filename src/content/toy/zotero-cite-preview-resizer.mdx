@@ -7,14 +7,14 @@ export const metadata = {
   image: "/projects/toy/zotero-cite-preview-resizer/thumbnail.png",
   banner: "/projects/toy/zotero-cite-preview-resizer/banner.png",
   start_date: "2025-09-08T00:00:00+0900",
-  end_date: "2025-09-25T00:00:00+0900",
+  end_date: "2026-10-02T00:00:00+0900",
   deploy_link: "https://github.com/jagaldol/zotero-cite-preview-resizer",
   image_list_path: "/projects/toy/zotero-cite-preview-resizer/images/",
 }
 
 Zotero PDF 리더에서 인용이나 주석 위에 마우스를 올리면 뜨는 미리보기 팝업은 지나치게 작아 글자를 읽기 위해서 자꾸 눈을 찌푸리게 되었습니다. 이런 불편을 해결하는 방법이 없을까 고민하다가, 직접 플러그인을 만들어보기로 했습니다.
 
-**Zotero Cite Preview Resizer**는 기본 팝업 크기를 800×500px로 넓히고, 사용자가 모서리를 드래그해 원하는 크기로 확대/축소할 수 있도록 만들어진 Zotero 7~9를 지원하는 플러그인입니다.
+**Zotero Cite Preview Resizer**는 기본 팝업 크기를 800×500px로 넓히고, 사용자가 모서리를 드래그해 원하는 크기로 확대/축소할 수 있도록 만들어진 Zotero 7~10을 지원하는 플러그인입니다.
 
 > 👉 GitHub 레포지토리: [🔗 jagaldol/zotero-cite-preview-resizer](https://github.com/jagaldol/zotero-cite-preview-resizer)
 
@@ -45,11 +45,12 @@ Zotero PDF 리더에서 인용이나 주석 위에 마우스를 올리면 뜨는
 
 ## ✨ 주요 기능
 
-- Zotero 리더의 모든 미리보기 팝업을 기본 800×500px로 확장하고, 세션 동안 기억합니다.
+- Zotero 리더의 미리보기 팝업을 기본 800×500px로 확장하고, 드래그한 크기를 설정에 저장해 다음 팝업에도 적용합니다.
 - `resize: both`를 이용해 드래그로 크기를 조절할 수 있고, 최대 95% 뷰포트까지 확대·축소됩니다.
 - 내부 콘텐츠는 `overflow: auto`로 스크롤되고, 이미지·SVG 등은 100% 폭에 맞춰 자동 리사이즈됩니다.
 - PDF뿐 아니라 EPUB, 스냅샷 등 Zotero Reader가 지원하는 모든 탭에서 동일하게 동작합니다.
-- 환경설정에서 기본 팝업 가로/세로 값을 즉시 변경할 수 있으며, 값은 Zotero 환경 설정에 안전하게 저장됩니다.
+- 환경설정에서 기본 크기를 고정하거나 팝업을 비활성화할 수 있습니다. 크기를 고정하면 드래그해도 저장된 기본값은 바뀌지 않습니다.
+- 설정 변경은 열려 있는 리더에도 즉시 반영됩니다. [v1.1.2](https://github.com/jagaldol/zotero-cite-preview-resizer/releases/tag/v1.1.2)에서 Zotero 10 호환성 수정을 반영했습니다.
 
 ## 🔌 설치 플로우
 
@@ -92,20 +93,20 @@ pref("popupHeight", 500)
 
 ## ⚙️ 환경설정 UI
 
-`Zotero.PreferencePanes.register`를 통해 최소한의 옵션만 갖춘 전용 설정 패널을 제공합니다.
+`Zotero.PreferencePanes.register`로 팝업 표시 여부, 크기 고정과 기본 가로·세로 값을 관리하는 설정 패널을 제공합니다.
 
 <figure style={{ textAlign: "center" }}>
   <img
     src="/projects/toy/zotero-cite-preview-resizer/preferences.png"
-    alt="Popup width와 Popup height를 설정하는 Preferences 화면"
+    alt="팝업 비활성화, 크기 고정과 기본 가로·세로 값을 설정하는 Preferences 화면"
     width="500"
     style={{ display: "block", margin: "0 auto" }}
   />
-  <figcaption>환경설정에서 팝업 기본 크기를 바로 조정</figcaption>
+  <figcaption>팝업 표시 여부와 크기 저장 방식을 설정하는 화면</figcaption>
 </figure>
 
 - 폭/높이 입력 필드는 Fluent 기반 다국어 label을 사용하며, 즉시 Zotero 기본 설정과 양방향 데이터 바인딩됩니다.
-- 하단에는 플러그인 이름·버전·제작자를 자동으로 렌더링하는 간단한 푸터가 표시됩니다.
+- 팝업을 비활성화하면 크기 관련 입력도 비활성화됩니다. 크기 고정을 끄면 드래그로 바꾼 크기가 설정에 저장됩니다.
 
 ## 🛠 개발 & 빌드 노트
 

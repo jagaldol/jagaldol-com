@@ -30,14 +30,14 @@ Lifebase의 핵심은 Vault에 함께 담긴 **행동 지침, 사용자 맥락, 
 
 <figure className="mx-auto my-8 w-full max-w-[1000px]">
   <a
-    href="/projects/ai/lifebase/diagrams/lifebase-assistant-harness.png"
+    href="/projects/ai/lifebase/diagrams/lifebase-assistant-harness-2026-11-29.png"
     target="_blank"
     rel="noreferrer"
     aria-label="개인비서 하네스 구성도 크게 보기"
   >
     <Image
-      src="/projects/ai/lifebase/diagrams/lifebase-assistant-harness.png"
-      alt="AGENTS.md와 사용자 맥락, 개인 기록, 핵심 2개와 작업별 14개 스킬로 구성한 Lifebase 개인비서 하네스"
+      src="/projects/ai/lifebase/diagrams/lifebase-assistant-harness-2026-11-29.png"
+      alt="AGENTS.md와 사용자 맥락, 개인 기록, 핵심 2개와 작업별 15개 스킬로 구성한 Lifebase 개인비서 하네스"
       width={1400}
       height={1266}
       sizes="(max-width: 1040px) 100vw, 1000px"
@@ -51,7 +51,7 @@ Lifebase의 핵심은 Vault에 함께 담긴 **행동 지침, 사용자 맥락, 
 
 `AGENTS.md`는 공통 행동 규칙과 작업의 진입점을 안내합니다. 상세 절차는 작업별 문서와 스킬로 나누어, 모든 지침을 한 번에 전달하지 않고 필요한 내용을 찾아 적용하도록 했습니다.
 
-전체 16개 스킬 가운데 **`lifebase`는 공통 작업 지침**, **`lifebase-note-writing`은 노트 작성의 품질 기준**을 담당합니다. 그 위에 일정 계획·하루 마감·Task 관리와 워크스페이스 정비, 업데이트·백업 절차를 구성했습니다.
+전체 17개 스킬 가운데 **`lifebase`는 공통 작업 지침**, **`lifebase-note-writing`은 노트 작성의 품질 기준**을 담당합니다. 그 위에 일정 계획·하루 마감·Task 관리와 워크스페이스 정비, 업데이트·백업 절차를 구성했습니다.
 
 예를 들어 일정을 계획할 때는 사용자 선호와 기존 일정, 진행 중인 Task를 참조하고 일간 노트에 계획을 작성합니다. 이후 사람이 Obsidian에서 수정한 내용도 같은 기록에 남습니다. 노트의 속성·위키링크·템플릿을 맞춰, 다음 작업에서 다시 찾아 활용할 수 있도록 했습니다.
 
@@ -144,10 +144,12 @@ Cloudflare Workers에 라이선스 API를 구현하고, D1에서 계정·이용 
 
 릴리스에서는 ZIP 내부 경로와 파일 해시, 필수 설정, 언어별 링크를 검증합니다. CLI는 macOS·Windows·Linux에서 테스트하고, CLI와 라이선스 서버의 연동도 통합 테스트로 확인합니다. Vault 제품과 npm CLI는 버전을 분리해 각각 배포합니다.
 
+실사용 피드백을 반영해 온보딩과 아침 정리 자동화를 개선했습니다.
+
 2026년 9월 10일 **첫 유료 판매를 완료했습니다.** 현재는 결제 확인 후 관리자 화면에서 라이선스를 발급하는 방식으로 운영하고 있으며, 자동 결제 연동은 후속 범위로 남겨두었습니다.
 
 ## 일정 관리에서 파생된 별도 플러그인
 
-Lifebase를 만들면서 기존 Day Planner의 날짜 넘김 처리와 하위 일정 편집도 개선했습니다. 이 작업은 **Day Planner Enhanced**라는 독립 Obsidian 플러그인으로 공개했으며, 2026년 9월 기준 1,500회 이상의 다운로드를 기록했습니다.
+Lifebase를 만들면서 기존 Day Planner의 날짜 넘김 처리와 하위 일정 편집도 개선했습니다. 이 작업은 **Day Planner Enhanced**라는 독립 Obsidian 플러그인으로 공개했으며, 2026년 11월 기준 3,800회 이상의 다운로드를 기록했습니다.
 
 [Day Planner Enhanced 개발 내용 보기 →](/projects/day-planner-enhanced)
