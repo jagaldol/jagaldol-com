@@ -46,7 +46,7 @@ export default function Profile() {
         </ProfileContent>
 
         <ProfileContent title="자격·시험">
-          <Paragraph content="TOEIC · 795점" description="2026.11.15. 응시 · 2028.11.15.까지 유효" />
+          <Paragraph content="TOEIC · 915점" description="2026.11.29. 응시 · 2028.11.29.까지 유효" />
           <Paragraph content="TOEIC Speaking · IM2, 120점" description="2025.03.15. 응시 · 2027.03.15.까지 유효" />
           <Paragraph content="SQL개발자(SQLD)" description="2024.12.13. 취득 · 영구 자격" />
           <Paragraph content="TOPCIT · 수준 4, 730점" description="2024.10.12. 응시" />
@@ -55,7 +55,6 @@ export default function Profile() {
             <summary className="cursor-pointer text-black/60">과거 시험 성적 · 유효기간 종료</summary>
             <div className="mt-3 flex flex-col gap-2">
               <Paragraph content="PCCP Python · Level 3, 700점" description="2024.06.01. 응시 · 2026.06.01. 만료" />
-              <Paragraph content="TOEIC · 830점" description="2023.12.10. 응시 · 2025.12.10. 만료" />
             </div>
           </details>
         </ProfileContent>
