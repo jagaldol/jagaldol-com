@@ -72,6 +72,13 @@ export function Experience() {
     >
       <h2 id="experience-title">경력</h2>
       <div className="experience-content min-w-0 break-keep [&_h3]:text-[25px] [&_p]:text-[15px] max-[701px]:[&_h3]:text-[23px] max-[701px]:mt-5">
+        <div className="mb-7 flex items-start justify-between gap-4 border-b border-[#dce4e9] pb-7 max-[701px]:flex-col max-[701px]:gap-1">
+          <div>
+            <h3 className="mb-2">SK브로드밴드</h3>
+            <p>AT/DT</p>
+          </div>
+          <p className="experience-date text-[#596b78] pt-2 tabular-nums max-[701px]:pt-0">2027.01. ~ 현재</p>
+        </div>
         <div className="flex items-start justify-between gap-4 max-[701px]:flex-col max-[701px]:gap-1">
           <div>
             <h3 className="mb-2">Upstage</h3>

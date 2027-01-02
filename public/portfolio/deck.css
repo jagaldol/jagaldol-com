@@ -372,14 +372,27 @@ button:focus-visible {
 .profile-columns .entry:last-child {
   margin-bottom: 0;
 }
+.career-current,
 .career-layout {
   display: grid;
   grid-template-columns: 490px 1fr;
   gap: 100px;
-  margin-top: 70px;
+  margin-top: 36px;
 }
+.career-current {
+  grid-template-columns: 490px 1fr auto;
+  align-items: center;
+  padding-bottom: 30px;
+  border-bottom: 1px solid var(--rule);
+}
+.career-current h3,
 .career-company h3 {
   font-size: 52px;
+}
+.career-current .career-period {
+  margin-top: 0;
+}
+.career-company h3 {
   margin-bottom: 22px;
 }
 .career-role,
@@ -396,12 +409,10 @@ button:focus-visible {
   font-size: 30px;
   line-height: 1.65;
 }
-.career-project {
+.career-project + .career-project {
+  margin-top: 36px;
   border-top: 1px solid var(--rule);
   padding-top: 28px;
-}
-.career-project + .career-project {
-  margin-top: 52px;
 }
 .career-project h3 {
   font-size: 34px;
